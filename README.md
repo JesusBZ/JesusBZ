@@ -6,7 +6,7 @@
 [![Portafolio Cuantitativo](https://img.shields.io/badge/Portafolio_Cuantitativo-jesusbz.github.io-0B1B33?style=for-the-badge&logo=googlechrome&logoColor=white)](https://jesusbz.github.io/)
 [![CV Ejecutivo Web](https://img.shields.io/badge/CV_Ejecutivo-jesusbzerpa.github.io-1D4ED8?style=for-the-badge&logo=readthedocs&logoColor=white)](https://jesusbzerpa.github.io/)
 [![Consultoría Financiera](https://img.shields.io/badge/Consultor%C3%ADa-jesusbezerpa.github.io-B8955A?style=for-the-badge&logo=databricks&logoColor=white)](https://jesusbezerpa.github.io/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Jes%C3%BAs_Zerpa-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jes%C3%BAs-zerpa-807646129/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Jes%C3%BAs_Zerpa-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jesusbzerpa/)
 [![RPubs](https://img.shields.io/badge/RPubs-10_Estudios_en_R-276DC3?style=for-the-badge&logo=r&logoColor=white)](https://rpubs.com/JesusZ)
 
 </div>
@@ -58,4 +58,4 @@ Economista con **+15 años de trayectoria** liderando **Planificación Financier
 - **Portafolio Principal:** [https://jesusbz.github.io/](https://jesusbz.github.io/)
 - **Trayectoria y CV Ejecutivo:** [https://jesusbzerpa.github.io/](https://jesusbzerpa.github.io/)
 - **Servicios de Consultoría FP&A y Data Science:** [https://jesusbezerpa.github.io/](https://jesusbezerpa.github.io/)
-- **LinkedIn:** [linkedin.com/in/jesús-zerpa-807646129](https://www.linkedin.com/in/jes%C3%BAs-zerpa-807646129/)
+- **LinkedIn:** [linkedin.com/in/jesusbzerpa](https://www.linkedin.com/in/jesusbzerpa/)
